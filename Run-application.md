@@ -8,4 +8,4 @@ Install project dependencies
 
 Run project on background
 
-    nohup node index.js
+    nohup node index.js &

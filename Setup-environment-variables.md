@@ -15,6 +15,6 @@ Now press **esc** key and type:
 
    :wq
 
-w = write
-q = quit
-wp = write and quit
+* w = write
+* q = quit
+* wp = write and quit
